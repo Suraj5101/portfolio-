@@ -9703,3 +9703,179 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* Project Card Box Background */
+.blog-entry {
+  background: #641d1d;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.blog-entry:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Inner spacing */
+.blog-entry .text {
+  padding: 25px;
+}
+
+/* Project Title */
+.blog-entry h3 a {
+  color: #000;
+  font-weight: 600;
+}
+
+.blog-entry h3 a:hover {
+  color: #ffbd39;
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .blog-entry {
+    margin-bottom: 30px;
+  }
+}
+
+/* ABOUT SECTION – MOBILE FIX */
+@media (max-width: 768px) {
+
+  #about-section .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  /* Stack image & info vertically */
+  .img-about .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Profile image */
+  .about-img img {
+    max-width: 180px;
+    margin: 0 auto 15px;
+  }
+
+  /* About info text */
+  .about-info p {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  /* Skills section */
+  .skill-mf {
+    margin-top: 20px;
+  }
+
+  .skill-mf span {
+    font-size: 13px;
+  }
+
+  .progress {
+    height: 6px;
+    margin-bottom: 10px;
+  }
+
+  /* Right side content */
+  #about-section .pl-lg-5 {
+    padding-left: 15px !important;
+  }
+
+  #about-section p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* About list */
+  .about-info li {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 10px;
+  }
+
+  .about-info li span:first-child {
+    font-weight: 600;
+    color: #ffbd39;
+  }
+
+  .about-info li span:last-child {
+    margin-left: 0;
+    font-size: 14px;
+  }
+}
+
+/* CONTACT SECTION – MOBILE FIX */
+@media (max-width: 768px) {
+
+  #contact-section {
+    padding-bottom: 40px;
+  }
+
+  /* Heading spacing */
+  #contact-section h2 {
+    font-size: 26px;
+  }
+
+  #contact-section p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* Contact cards */
+  .contact-info .box {
+    padding: 25px 15px;
+    margin-bottom: 15px;
+  }
+
+  .contact-info .icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 10px;
+  }
+
+  .contact-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .contact-info p,
+  .contact-info a {
+    font-size: 14px;
+    word-break: break-word;
+  }
+
+  /* Resume link */
+  .contact-info a {
+    display: inline-block;
+  }
+
+  /* Question CTA */
+  #contact-section h2 span {
+    display: inline-block;
+    color: #ffbd39;
+  }
+
+  #contact-section .btn {
+    display: block;
+    width: fit-content;
+    margin: 15px auto 0;
+  }
+
+  /* Social links */
+  .ftco-footer-social {
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 18px;
+  }
+
+  .ftco-footer-social li.normal-txt {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+}
+
